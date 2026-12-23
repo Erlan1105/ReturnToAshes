@@ -12,3 +12,5 @@ include(extern/CommonLibSSE-NG/cmake/CommonLibSSE.cmake)
 add_commonlibsse_plugin(ReturnToAshes USE_ADDRESS_LIBRARY AUTHOR "Jonathas" SOURCES src/main.cpp)
 
 target_precompile_headers(ReturnToAshes PRIVATE extern/CommonLibSSE-NG/include/SKSE/Impl/PCH.h)
+target_compile_options(ReturnToAshes PRIVATE
+	"$<$<CXX_COMPILER_ID:MSVC>:/FI${CMAKE_CURRENT_SOURCE_DIR}/src/StringViewLiterals.h>")
