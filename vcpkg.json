@@ -1,0 +1,6 @@
+{
+  "name": "return-to-ashes",
+  "version-string": "0.1.0",
+  "builtin-baseline": "fc3f61366102c1f0d4547c06d03c523bb18c13a7",
+  "dependencies": [ "rapidcsv", "spdlog" ]
+}
