@@ -10,3 +10,4 @@ add_subdirectory(extern/CommonLibSSE-NG EXCLUDE_FROM_ALL)
 include(extern/CommonLibSSE-NG/cmake/CommonLibSSE.cmake)
 
 add_commonlibsse_plugin(ReturnToAshes USE_ADDRESS_LIBRARY AUTHOR "Jonathas" SOURCES src/main.cpp)
+target_precompile_headers(ReturnToAshes PRIVATE extern/CommonLibSSE-NG/include/SKSE/Impl/PCH.h)
